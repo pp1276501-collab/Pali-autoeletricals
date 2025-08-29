@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pali Auto Electricals</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #1d4350, #a43931);
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.5);
+    }
+    header h1 {
+      margin: 10px 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin: 5px 0;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: rgba(0,0,0,0.3);
+      border-radius: 12px;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease-out;
+    }
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2em;
+      color: #ffd700;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      line-height: 1.8em;
+      font-size: 1.1em;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+      font-size: 0.9em;
+    }
+    .contact-info {
+      text-align: center;
+      line-height: 1.8em;
+    }
+    .contact-info a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+    .buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #ffd700;
+      color: #111;
+      padding: 12px 20px;
+      margin: 8px;
+      border-radius: 30px;
+      font-size: 1.1em;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #fff;
+      color: #000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      border-radius: 50%;
+      text-align: center;
+      box-shadow: 2px 2px 5px #999;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .whatsapp-float img {
+      width: 35px;
+      height: 35px;
+    }
+    .whatsapp-float:hover {
+      background-color: #20b954;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pali Auto Electricals</h1>
+    <p>Car, Bus & Vehicle Electrical Services - Gandai, Chhattisgarh</p>
+  </header>
+
+  <nav aria-label="Main Navigation">
+    <a href="#services">Services</a>
+    <a href="#battery">Amron Battery</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>🔧 Self Motor Repair</li>
+      <li>⚡ Alternator Repair</li>
+      <li>🔋 Battery Service (Including Amron Battery Sales)</li>
+      <li>🚘 Power Window Repair</li>
+      <li>🔐 Central Locking System</li>
+      <li>💻 ECM Services</li>
+      <li>🛠️ Coding & Electrical Solutions</li>
+    </ul>
+  </section>
+
+  <section id="battery">
+    <h2>Amron Battery Sales</h2>
+    <p>We sell genuine Amron Batteries for cars, bikes, and other vehicles. High performance and long-lasting batteries available in stock.</p>
+  </section>
+
+  <section id="location">
+    <h2>Our Location</h2>
+    <p style="text-align:center;">Pali Auto Electricals, Gandai, Chhattisgarh 491888</p>
+    <div class="buttons">
+      <a href="https://www.google.com/maps?q=Pali+Auto+Electricals+Gandai+Chhattisgarh+491888" target="_blank" class="btn">📍 Get Directions</a>
+    </div>
+
+    <!-- Google Maps Embed -->
+    <iframe 
+      src="https://www.google.com/maps?q=Pali+Auto+Electricals+Gandai+Chhattisgarh+491888&output=embed" 
+      width="100%" height="300" style="border:0; border-radius:12px; margin-top:15px;" 
+      allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>Phone: <a href="tel:+917000859873">7000859873</a> | <a href="https://wa.me/917000859873">WhatsApp</a></p>
+      <p>Phone: <a href="tel:+916261348145">6261348145</a> | <a href="https://wa.me/916261348145">WhatsApp</a></p>
+    </div>
+    <div class="buttons">
+      <a href="tel:+917000859873" class="btn">📞 Call Now</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Pali Auto Electricals | All Rights Reserved
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917000859873" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <script>
+    const sections = document.querySelectorAll("section");
+    const showOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const secTop = sec.getBoundingClientRect().top;
+        if (secTop < triggerBottom) {
+          sec.classList.add("show");
+        }
+      });
+    };
+    window.addEventListener("scroll", showOnScroll);
+    window.addEventListener("load", showOnScroll);
+  </script>
+
+</body>
+</html>
